@@ -27,9 +27,11 @@ DEBUG = os.environ.get('DJANGO_DEBUG', '1') == '1'
 
 
 ALLOWED_HOSTS = ['127.0.0.1', 'localhost', '.trycloudflare.com',
-                 'raeillu.pythonanywhere.com']
+                 'raeillu.pythonanywhere.com'
+                 'ishoap.pythonanywhere.com']
 CSRF_TRUSTED_ORIGINS = ['https://*.trycloudflare.com',
-                        'https://raeillu.pythonanywhere.com']
+                        'https://raeillu.pythonanywhere.com'
+                        'https://ishoap.pythonanywhere.com']
 
 
 STATIC_URL = 'static/'
