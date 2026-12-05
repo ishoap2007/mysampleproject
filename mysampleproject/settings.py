@@ -26,12 +26,10 @@ SECRET_KEY = os.environ.get('DJANGO_SECRET_KEY', 'keep-your-current-local-key-he
 DEBUG = os.environ.get('DJANGO_DEBUG', '1') == '1'
 
 
-ALLOWED_HOSTS = ['127.0.0.1', 'localhost', '.trycloudflare.com',
-                 'raeillu.pythonanywhere.com',
+ALLOWED_HOSTS = ['.trycloudflare.com',
                  'ishoap.pythonanywhere.com', '127.0.0.1', 'localhost']
 
 CSRF_TRUSTED_ORIGINS = ['https://*.trycloudflare.com',
-                        'https://raeillu.pythonanywhere.com',
                         'https://ishoap.pythonanywhere.com']
 
 
